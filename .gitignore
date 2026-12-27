@@ -1,0 +1,5 @@
+engines/partial-fraction/partfrac
+*.exe
+*.o
+*.out
+.DS_Store
